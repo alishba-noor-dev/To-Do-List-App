@@ -1,2 +1,17 @@
-# To-Do-List-App
-A to-do list app to add, complete, search and organize daily tasks with priority levels and progress tracking, built with HTML, CSS and JavaScript.
+# To Do List App
+
+A simple and clean app to organize daily tasks.
+Features
+Add, edit and delete tasks
+Mark tasks as complete
+Search tasks
+Priority levels
+Progress tracking
+Fully responsive design
+Built With
+HTML
+CSS
+JavaScript
+Author
+Alishba Noor — Frontend Developer
+
